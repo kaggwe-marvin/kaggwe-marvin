@@ -1,5 +1,4 @@
 ## Hi, I'm Marvin
----
 ### Certifications
 **GitHub Foundations** · GitHub / Microsoft · November 2026  
 [![GitHub Foundations Certified](https://img.shields.io/badge/GitHub_Foundations-Certified-2ea44f?logo=github&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/kaggwemarvinvictor-9683/189CABAC59C3AEA7?sharingId=6C3B5A3ACEDD9B9C)
