@@ -2,7 +2,6 @@
 
 ### Web, mobile and desktop developer · Kampala, Uganda
 ![Location](https://img.shields.io/badge/Location-Kampala_%7C_Remote-0969da)
-![Education](https://img.shields.io/badge/MUBS-Final_year_BBC-1f2937)
 ![GitHub Foundations](https://img.shields.io/badge/GitHub_Foundations-Certified-2ea44f?logo=github&logoColor=white)
 
 I build **web, mobile and desktop** apps, and I care about clean, reliable releases.
@@ -15,6 +14,7 @@ I build **web, mobile and desktop** apps, and I care about clean, reliable relea
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
 **Web and mobile**
+
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 
 **Desktop**  
